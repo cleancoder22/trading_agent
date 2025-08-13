@@ -1,0 +1,160 @@
+# Rust
+target/
+**/target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+*.out
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.docker
+config/*.env
+config/.env
+data/.env*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+data/questdb/db/
+data/redis/dump.rdb
+data/redis/appendonlydir/
+data/timescaledb/
+
+# Docker
+.docker/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Build artifacts
+dist/
+build/
+out/
+
+# Node modules (if any JS tooling)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (if any Python scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# MacOS
+.AppleDouble
+.LSOverride
+Icon
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Redis persistence
+dump.rdb
+appendonly.aof
+
+# QuestDB data
+data/questdb/db/
+data/questdb/tmp/
+data/questdb/public/
+questdb/
+
+# TimescaleDB data
+data/timescaledb/
+timescaledb/
+postgresql.log
+
+# Redis data
+data/redis/
+redis/
+
+# Trading data (you may want to keep some of this)
+# Uncomment lines below if you want to ignore trading data
+# data/*.csv
+# data/*.json
+# data/historical/
+# data/market_data/
+
+# API keys and secrets
+*.key
+*.pem
+secrets.json
+credentials.json
+
+# Coverage reports
+coverage/
+*.cover
+*.coverage
+.nyc_output
+
+# Test results
+test-results/
+junit.xml
+
+# Cache
+.cache/
+*.cache
+
+# Rust-specific
+# Remove Cargo.lock from here if this is a binary crate
+/target
+
+# AI model files (if any)
+*.model
+*.pkl
+*.h5
+*.pb
+model_ai/trained_models/
+model_ai/checkpoints/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,15 @@
+# Matrix Mind Sync Timer Configuration
+# Copy to /etc/systemd/system/ for production deployments
+
+[Unit]
+Description=Matrix Mind Daily Sync Timer
+Requires=matrix-mind-sync.service
+
+[Timer]
+# Run daily at 8:45 AM IST
+OnCalendar=*-*-* 08:45:00
+Persistent=true
+RandomizedDelaySec=60
+
+[Install]
+WantedBy=timers.target

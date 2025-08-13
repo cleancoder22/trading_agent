@@ -1,0 +1,15 @@
+# Matrix Mind Weekly Cleanup Timer
+# Copy to /etc/systemd/system/ for production deployments
+
+[Unit]
+Description=Matrix Mind Weekly Cleanup Timer
+Requires=matrix-mind-cleanup.service
+
+[Timer]
+# Run weekly on Sunday at 9:00 AM IST
+OnCalendar=Sun *-*-* 09:00:00
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

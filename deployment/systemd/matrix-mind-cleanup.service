@@ -1,0 +1,29 @@
+# Matrix Mind Weekly Cleanup Service
+# Copy to /etc/systemd/system/ for production deployments
+
+[Unit]
+Description=Matrix Mind Underlying Assets Weekly Cleanup
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+Type=oneshot
+User=trading
+Group=trading
+WorkingDirectory=/opt/matrix_mind/trading_agent
+Environment="RUST_LOG=info"
+Environment="PATH=/usr/local/bin:/usr/bin:/bin"
+ExecStart=/opt/matrix_mind/trading_agent/scripts/sync_underlying_assets.sh --mode cleanup
+StandardOutput=journal
+StandardError=journal
+TimeoutSec=120
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/log/matrix_mind /opt/matrix_mind/trading_agent/data/target
+
+[Install]
+WantedBy=multi-user.target
